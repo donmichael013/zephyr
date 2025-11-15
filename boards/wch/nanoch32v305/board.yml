@@ -1,0 +1,6 @@
+board:
+  name: nanoch32v305
+  full_name: MuseLab nanoCH32V305
+  vendor: MuseLab
+  socs:
+    - name: ch32v305

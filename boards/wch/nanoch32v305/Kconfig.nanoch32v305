@@ -1,0 +1,5 @@
+# Copyright (c) 2025 Don Michael
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_NANOCH32V305
+	select SOC_CH32V305
