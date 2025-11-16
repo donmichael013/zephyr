@@ -1,0 +1,16 @@
+# Copyright (c) 2025 Don Michael
+# SPDX-License-Identifier: Apache-2.0
+
+description: |
+  WCH CH23V30X USB Device Peripheral.
+
+compatible: "wch,usbhsd"
+
+include: [usb-ep.yaml]
+
+properties:
+  reg:
+    required: true
+
+  interrupts:
+    required: true

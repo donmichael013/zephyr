@@ -1,0 +1,26 @@
+# Copyright (c) 2025 Don Michael
+# SPDX-License-Identifier: Apache-2.0
+
+config UDC_CH32V30X
+	bool "Driver for ch32v30x series soc USB Device peripheral"
+	default y
+	depends on DT_HAS_WCH_USBHSD_ENABLED
+	select EVENTS
+	help
+	  Driver for ch32v30x series soc USB Device peripheral
+
+if UDC_CH32V30X
+
+config UDC_CH32V30X_STACK_SIZE
+	int "UDC controller driver internal thread stack size"
+	default 512
+	help
+	  Device controller driver internal thread stack size.
+
+config UDC_CH32V30X_THREAD_PRIORITY
+	int "UDC controller driver thread priority"
+	default 8
+	help
+	  Device controller driver thread priority.
+
+endif # UDC_CH32V30X

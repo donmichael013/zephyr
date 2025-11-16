@@ -218,6 +218,17 @@
 				     <101>, <102>, <103>;
 			dma-channels = <11>;
 		};
+
+		usbhsd0: usbhsd@40023400 {
+			compatible = "wch,usbhsd";
+			reg = <0x40023400 0x400>;
+			clocks = <&rcc CH32V20X_V30X_CLOCK_USBHS>;
+			interrupt-parent = <&pfic>;
+			interrupts = <85>;
+			num-bidir-endpoints = <16>;
+			status = "disabled";
+		};
+
 	};
 };
 
